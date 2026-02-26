@@ -1,0 +1,328 @@
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* ===== BACKGROUND ===== */
+.home-page-wrapper {
+  min-height: 100vh;
+  background-image: url("/src/assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== GLASS CARD ===== */
+.filter-wrapper {
+  width: 500px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 30px 40px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  flex: 1;
+  max-width: 600px;
+  margin-left: 120px;
+}
+
+/* ===== VERTICAL FORM ===== */
+.form-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+}
+
+.field label {
+  font-size: 18px;   /* 🔥 increase from 14px */
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #2b310c;
+}
+
+.field select {
+  height: 38px;          /* 🔥 reduced height */
+  font-size: 15px;       /* slightly smaller text */
+  padding: 0 10px;
+  border-radius: 6px;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  outline: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: 0.25s;
+  width: 95%;
+  margin-left: 15px;
+}
+
+.field select:focus {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+
+
+.show-btn {
+  padding: 12px 40px;
+  background: linear-gradient(90deg, #3aa0ff, #2a63ff);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+.show-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.65);
+}
+
+
+
+/* ===== ERROR ===== */
+.error-msg {
+  margin-top: 6px;
+  color: #fecaca;
+  font-weight: 600;
+  font-size: 13px;
+  text-align: center;
+}
+/* MAIN LAYOUT */
+.home-main-layout {
+  display: flex;
+  justify-content: space-between;   /* 🔥 spread left & right */
+  align-items: center;
+  gap: 80px;
+  min-height: 100vh;
+  padding: 40px 100px;   /* 🔥 add side padding */
+}
+
+/* LEFT SIDE - CHART */
+.chart-box {
+  flex: 1;                 /* take equal space */
+  max-width: 350px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* RIGHT SIDE - FILTER */
+
+
+/* ===== LEFT SIDE - SINGLE PIE CHART ===== */
+.chart-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Updated Chart Box */
+.chart-box {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(6px);
+}
+
+/* Chart Title */
+.chart-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+/* Pie Size Control */
+.pie-wrapper {
+  width: 100%;
+  height: 300px;   /* 🔥 increase/decrease chart size here */
+  position: relative;
+}
+
+/* Chart Info Section */
+.chart-info {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.chart-info p {
+  margin: 6px 0;
+  font-weight: 500;
+}
+/* Container for both buttons */
+.btn-container {
+  display: flex;
+  justify-content: flex-end;   /* move buttons to right */
+  gap: 30px;                   /* space between buttons */
+  margin-top: 20px;
+}
+
+/* Show Button Style */
+.show-btn {
+  background: linear-gradient(135deg, #4a90e2, #007bff);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+/* Report Button Same Style */
+.report-btn {
+  background: linear-gradient(135deg, #4a90e2, #007bff);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+  margin-left: 40px;
+  
+}
+
+/* Hover Effect */
+.show-btn:hover,
+.report-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+.btn-wrapper
+{
+  margin-left: 100px;
+  margin-top: 30px;
+}
+/* ===== REMOVE SCROLL ===== */
+body {
+  overflow: hidden;
+}
+
+/* ===== MAIN LAYOUT FIX ===== */
+.home-main-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  height: 100vh;
+}
+
+/* REMOVE EXTRA LEFT SPACE */
+.filter-wrapper {
+  margin-left: 0 !important;
+}
+
+/* BUTTON WRAPPER */
+.btn-wrapper {
+  margin-left: 0 !important;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;   /* 🔥 controls space between buttons */
+}
+
+/* REMOVE EXTRA LEFT SPACE */
+.report-btn {
+  margin-left: 0 !important;
+}
+/* ===== REMOVE SCROLLBAR ===== */
+body {
+  overflow: hidden;
+}
+
+/* ===== MAIN LAYOUT TIGHT SPACING ===== */
+.home-main-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;          /* 🔥 reduce space between left & right */
+  width: 100%;
+  height: 100vh;
+  padding: 20px 40px; /* less outer padding */
+}
+
+/* LEFT PANEL WIDTH */
+.filter-wrapper {
+  width: 480px;       /* slightly smaller */
+  max-width: 480px;
+  margin-left: 0 !important;
+}
+
+/* RIGHT CHART */
+.chart-container {
+  flex: 0 0 auto;     /* prevent extra expansion */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CHART CARD */
+.chart-box {
+  width: 380px;       /* reduce chart card width */
+  padding: 25px;
+}
+.chart-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.35);
+}
+
+/* ===== BUTTON ALIGN CENTER ===== */
+.btn-wrapper {
+  margin-left: 0 !important;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+/* ===== BUTTON WRAPPER ===== */
+.btn-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+/* ===== COMMON BUTTON STYLE ===== */
+.action-btn {
+  width: 140px;              /* 🔥 same width */
+  height: 45px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;                  /* space between icon & text */
+  background: linear-gradient(135deg, #4a90e2, #007bff);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  transition: 0.3s;
+}
+
+/* Hover */
+.action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}

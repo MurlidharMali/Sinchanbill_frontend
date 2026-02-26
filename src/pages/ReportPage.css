@@ -1,0 +1,48 @@
+/* BACKGROUND SAME AS HOME */
+.report-wrapper {
+  min-height: 100vh;
+  background-image: url("/src/assets/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* GLASS CARD */
+.report-card {
+  width: 650px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+/* TITLE */
+.report-card h2 {
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+/* CHART AREA */
+.bar-chart {
+  height: 350px;
+}
+
+/* INFO TEXT */
+.report-info {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.report-info p {
+  margin: 5px 0;
+}
+/* ACTIVE BUTTON EFFECT */
+.report-btn.active {
+  background: linear-gradient(135deg, #4facfe, #00c6ff);
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}

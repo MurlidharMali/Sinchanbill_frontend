@@ -1,0 +1,187 @@
+/* ================================
+   MAIN WRAPPER
+================================ */
+.showtable-wrapper {
+  padding: 20px;
+  background: #f4f6f9;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ================================
+   BUTTON ROW (NEW)
+================================ */
+.button-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* ================================
+   BACK BUTTON
+================================ */
+.back-btn {
+  background: #1e90ff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  width: auto; /* IMPORTANT: remove full width */
+}
+
+.back-btn:hover {
+  background: #187bcd;
+}
+
+/* ================================
+   DOWNLOAD BUTTON
+================================ */
+.download-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.download-btn:hover {
+  background-color: #218838;
+}
+
+/* ================================
+   INFO CARD
+================================ */
+.info-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.info-card h3 {
+  margin: 0 0 12px 0;
+  font-size: 17px;
+  color: #333;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 6px;
+}
+
+.info-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.info-card p b {
+  color: #222;
+  font-weight: 600;
+}
+
+/* ================================
+   TABLE TITLE
+================================ */
+.table-title {
+  margin: 10px 0 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* ================================
+   DATA TABLE
+================================ */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.data-table thead {
+  background: #2f80ed;
+}
+
+.data-table thead th {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.data-table tbody td {
+  font-size: 13px;
+  padding: 9px 10px;
+  border-bottom: 1px solid #e6e6e6;
+  color: #333;
+}
+
+.data-table tbody tr:hover {
+  background: #f1f7ff;
+}
+
+/* ================================
+   NO DATA ROW
+================================ */
+.data-table tbody tr td[colspan] {
+  text-align: center;
+  font-weight: 500;
+  color: #777;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .info-card p {
+    font-size: 13px;
+  }
+
+  .data-table thead {
+    display: none;
+  }
+
+  .data-table,
+  .data-table tbody,
+  .data-table tr,
+  .data-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .data-table tr {
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    padding: 8px;
+  }
+
+  .data-table td {
+    border: none;
+    padding: 6px 8px;
+    position: relative;
+    font-size: 13px;
+  }
+
+  .data-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    display: block;
+    color: #555;
+    margin-bottom: 2px;
+  }
+
+  .button-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

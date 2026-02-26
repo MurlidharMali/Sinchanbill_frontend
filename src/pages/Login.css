@@ -1,0 +1,143 @@
+/* ===== Full Page Background ===== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* ===== Card Design ===== */
+.login-card {
+  width: 380px;
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+
+  text-align: center;
+  backdrop-filter: blur(10px);
+
+  animation: fadeIn 0.8s ease;
+}
+
+/* ===== Logo ===== */
+.login-logo {
+  width: 130px;
+  margin-bottom: 10px;
+}
+
+/* ===== Department Text ===== */
+.dept-text {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* ===== Title ===== */
+.title {
+  color: #1565c0;
+  margin-bottom: 20px;
+}
+
+/* ===== Inputs ===== */
+.input-group input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #1565c0;
+  box-shadow: 0 0 8px rgba(21, 101, 192, 0.3);
+}
+
+/* ===== Login Button ===== */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+
+  background: linear-gradient(135deg, #1565c0, #0d47a1);
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+
+  letter-spacing: 0.5px;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Message ===== */
+.login-message {
+  margin-top: 12px;
+  font-weight: 500;
+}
+
+/* ===== Scroll Bar Bottom ===== */
+.scroll-container {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background: #ffffff;
+  overflow: hidden;
+  border-top: 1px solid #ddd;
+}
+
+.scroll-text {
+  position: absolute;
+  white-space: nowrap;
+  color: #1565c0;
+  font-weight: 500;
+
+  left: 100%;
+  animation: fullScroll 30s linear infinite;
+}
+
+@keyframes fullScroll {
+  from {
+    left: 100%;
+  }
+  to {
+    left: -100%;
+  }
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
